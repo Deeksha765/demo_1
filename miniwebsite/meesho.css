@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding : 0;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    border: border-box;
+}
+
+.line{
+    
+    border-right: 2px solid #CECEDE;
+    height:40px;
+}   
+.border{
+    border:1px solid transparent;
+}
+.border:hover{
+    border:1px solid black;
+}
+
+
+/**Box 1**/
+.navbar{
+    height: 70px;
+    background-color:#FFFFFF;
+    color:#353543;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.logo{
+    background-image: url("https://www.meesho.com/assets/svgicons/meeshoLogo.svg");
+    background-size: cover;
+    width:156px;
+    height:36px;
+}
+
+
+/**Box 2**/
+.nav-search{
+    color:#3d3d47;
+    display: flex;
+    width: 700px;
+    height: 25px;
+    background-color: #ffffff;
+    border: 1px solid #3d3d47;
+    border-radius:5px;
+    padding: 11px 11px 11px 11px;
+}  
+.search-input{
+   width: 680px;
+   height: 21px;
+  font-size: 1rem;
+}
+
+.search-icon{
+    width:20px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #5f5f60;
+    margin-right: 2px;
+    padding:0px 8px 0px 0px;
+}
+
+/**Box 3&4**/
+.nav-supplier{
+    width:90px;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 20px;
+    color: #353543;
+}
+.nav-relation{
+    width:90px;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 20px;
+    color: #353543;
+   
+}
+
+/**Box 5&6**/
+
+.nav-profile{
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 20px;
+    color: #353543;
+}
+.nav-cart{
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 20px;
+    color: #353543;
+}
+.nav-profile i{
+    padding-left:20px;
+}
+.nav-cart i{
+    padding-left:8px;
+}
+
+/**Panel**/
+.panel-opt{
+    height: 52px;
+    background-color:#FFFFFF;
+    color:#353543;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: sticky;
+    top: 70px;
+}
+
+/**Hero-section**/
+.hero-section{
+    background-image: url('https://images.meesho.com/images/marketing/1746425994914.webp');
+    background-size: cover;
+    height: 400px;
+}
+.hero-meage{
+    font-size: 2rem;
+    font-weight:590;
+    color: #FFFFFF;
+    padding-left: 900px;
+    padding-top: 100px;
+    line-height: 60px;
+    transform: scaleY(1.1);
+}
+.hero-meage button{
+    height: 60px;
+    width: 150px;
+    background-color: #F9F9F9;
+    color: #580A46;
+    font-size: 24px;
+    font-weight: 540;
+    border-radius: 8px;
+    border-color: transparent;
+    margin-top: 30px;
+}   
+
+/**feature section**/
+.feature-sec{
+  height: 71px;
+  background-color: #FDEEFA;
+  padding: 16px 16px 12px 12px;
+}
+.feature-content{
+    font-size: 1rem;
+    width: 1303px;
+    height: 55px;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid rgba(220, 148, 208, 0.5);
+    border-radius: 8px;
+    padding-right: 60px;
+} 
+.feature-content i{
+    width: 1px;
+    font-size: 1rem;
+    color: #000000;
+    padding-right: 32px;
+}
+
+.lines2{
+    border-right: 3px solid rgba(220, 148, 208, 0.5);
+    height:16px;
+    padding-right : 8rem;
+}
